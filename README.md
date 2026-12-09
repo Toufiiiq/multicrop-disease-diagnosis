@@ -20,7 +20,7 @@ The refined CLIP embeddings are subsequently used to train three complementary c
 
 ## Proposed Methodology
 
-The framework consists of the following stages:
+The framework consists of eight stages:
 
 1. **Dataset Preparation:** Image cleaning, resizing, and normalization.
 2. **Prompt Engineering:** Designing disease-specific textual descriptions.
@@ -31,6 +31,10 @@ The framework consists of the following stages:
 7. **Supervised Classification:** Training MLP, XGBoost, and CatBoost classifiers.
 8. **Probability Averaging Ensemble:** Combining classifier probabilities for final disease prediction.
 
+**Detailed methodology:** [View algorithmic pseudocode](methodology/pseudocode.md).
+
+**Framework architecture:** [View the framework diagram](figures/framework.md).
+
 ## Dataset
 
 The study uses a multi-crop plant disease dataset containing:
@@ -38,8 +42,6 @@ The study uses a multi-crop plant disease dataset containing:
 - **Crop species:** Chili, Corn, Potato, and Tea.
 - **Disease categories:** 9.
 - **Total images:** 4,451.
-
-The dataset covers the following disease categories:
 
 | Crop | Disease categories |
 |---|---|
@@ -61,12 +63,26 @@ The thesis reports the following performance across different refinement stages:
 
 The final ensemble achieved:
 
-- Precision: 96.31%
-- Recall: 96.14%
-- F1-score: 96.12%
-- Accuracy: 96.14%
+- **Precision:** 96.31%
+- **Recall:** 96.14%
+- **F1-score:** 96.12%
+- **Accuracy:** 96.14%
 
-These results demonstrate the reported improvements associated with pseudo-label refinement and probability-level ensemble learning.
+These are thesis-reported experimental results. The repository provides the research documentation and does not independently reproduce the experiments.
+
+**Detailed results:** [View performance metrics](results/performance.md).
+
+## Research Figures
+
+The repository includes visual materials documenting the experimental framework and findings:
+
+- Cluster purity after MVC and PFC.
+- Confusion matrix after refinement stages.
+- Classification accuracy across refinement stages.
+- t-SNE feature-space visualization.
+- Final ensemble confusion matrix.
+
+[View all research figures](figures/README.md).
 
 ## Research Contributions
 
@@ -80,20 +96,53 @@ These results demonstrate the reported improvements associated with pseudo-label
 
 Python · PyTorch · CLIP · Scikit-learn · HDBSCAN · XGBoost · CatBoost · Google Colab · Kaggle
 
-## Research Scope and Future Directions
+## Limitations and Future Work
 
-Future research directions include:
+The study identifies challenges involving visually similar disease symptoms, prompt dependency, and the need for validation under real-world field conditions.
+
+Potential future directions include:
 
 - Evaluation under real-world agricultural field conditions.
 - Improving robustness to environmental variations and visually similar diseases.
 - Exploring additional vision-language foundation models.
 - Developing practical AI-assisted agricultural decision-support systems.
 
+For further details:
+
+- [Research limitations](limitations.md)
+- [Future research directions](future-work.md)
+
+## Repository Structure
+
+```text
+multicrop-disease-diagnosis/
+│
+├── figures/
+│   ├── framework.md
+│   ├── README.md
+│   ├── figure-4-1-cluster-purity.png
+│   ├── figure-4-2-refinement-confusion-matrix.png
+│   ├── figure-4-3-classification-accuracy.png
+│   ├── figure-4-4-tsne-embeddings.png
+│   └── figure-4-5-final-ensemble-confusion-matrix.png
+│
+├── methodology/
+│   └── pseudocode.md
+│
+├── results/
+│   └── performance.md
+│
+├── README.md
+├── CITATION.cff
+├── limitations.md
+└── future-work.md
+```
+
 ## Repository Scope
 
-This repository presents the research methodology, framework architecture, experimental findings, and technical documentation.
+This repository presents the research methodology, framework architecture, experimental findings, algorithmic pseudocode, and technical documentation.
 
-It is intended as a research portfolio and documentation of the thesis work. The complete executable implementation, trained model weights, and original experimental notebooks are not publicly distributed.
+It is intended as a research portfolio and documentation of the undergraduate thesis. The complete executable implementation, trained model weights, original experimental notebooks, and dataset images are not publicly distributed.
 
 ## Author
 
