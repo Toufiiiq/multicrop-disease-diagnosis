@@ -1,0 +1,10 @@
+
+cff-version: 1.2.0
+message: "If you use this research repository, please cite the thesis."
+title: "A Vision-Language Framework for Multi-Crop Disease Diagnosis via Pseudo-Label Refinement and Ensemble Learning"
+type: thesis
+authors:
+  - family-names: Islam
+    given-names: Toufiq
+year: 2026
+institution: "Rajshahi University of Engineering & Technology"
