@@ -110,7 +110,7 @@ Potential future directions include:
 For further details:
 
 - [Research limitations](limitations.md)
-- [Future research directions](future-work.md)
+- [Future research directions](https://github.com/Toufiiiq/multicrop-disease-diagnosis/blob/main/future%20work.md)
 
 ## Repository Structure
 
